@@ -1,0 +1,9 @@
+pandas
+fastapi
+black
+pytest
+uvicorn
+scikit-learn
+joblib
+numpy
+geopy
